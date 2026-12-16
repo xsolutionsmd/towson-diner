@@ -138,3 +138,7 @@ no decorative numbering, and the already confirmed business-asset authorization.
 ## Branch contract
 
 This repository has no shared dev branch. Long-lived branches: `main` (production) and `derek-dev`, `abdul-dev` (personal preview environments). Wherever this guide says dev, use your own preview branch; promote with a reviewed PR into main, then synchronize only authorized preview targets while preserving their independent work.
+
+<!-- roost:guide:start -->
+Read [docs/roost/sandbox-and-production.md](docs/roost/sandbox-and-production.md) before working on this app.
+<!-- roost:guide:end -->
