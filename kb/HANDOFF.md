@@ -51,3 +51,7 @@ Retain original media, provenance, required review/release evidence and the unch
 ## Documentation publication
 
 Only this handoff and docs/VALIDATION.md are published in a docs-only `[skip ci]` commit. The reviewed application/runtime and release inputs remain identical to the live `5588348d0e3d2f7463d07d3e3d7d1db371c4e35c` tree. The private final receipt distinguishes the documentation source revision from the live application revision. No additional release, app tests or live probes are initiated; Slack delivery remains pending as recorded above.
+
+## December 22, 2026 hosting
+
+The Roost preview is https://towsondiner-sandbox.xsolutionsmd.com. The dev branch stays in Git with its separate work. The hosting change is limited to disabling its runtime in `ops.yaml`. Check both sites after release.
